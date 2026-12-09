@@ -136,3 +136,8 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--text
 .sot-top .tracks{counter-reset:sot}
 .sot-top .tracks li::before{content:counter(sot) ".";font-family:"Space Mono",monospace;color:var(--muted);font-size:.85rem;width:1.6rem;flex:none}
 .sot-top .tracks .mini{margin-left:auto;white-space:nowrap}
+
+.sot-top{align-items:start}
+.sot-top .sot-left .cover{margin:1.4rem 0 0}
+.sot-top .sot-left .btns{margin-top:1.4rem}
+.sot-top .tracklist{margin-top:0}
