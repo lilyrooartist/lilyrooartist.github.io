@@ -11,9 +11,9 @@ window.LR_RELEASES = {
   albumDate: "2026-12-29",
   leadTitle: "Going Bigger",
   tracks: [
-    { pos: 1, title: "Ask Me",          date: "2026-12-25", youtube: "", cover: "01-ask-me.jpg",        duration: "3:22", blurb: "A small list of skills. Ask her." },
+    { pos: 1, title: "Ask Me",          date: "2026-12-11", youtube: "", cover: "01-ask-me.jpg",        duration: "3:22", blurb: "A small list of skills. Ask her." },
     { pos: 2, title: "Nobody Lost",     date: "2026-12-18", youtube: "", cover: "02-nobody-lost.jpg",   duration: "3:13", blurb: "A blazer, a sign-up sheet, and a lab that was empty until it wasn&rsquo;t." },
-    { pos: 3, title: "Foodie",          date: "2026-12-11", youtube: "", cover: "03-foodie.jpg",        duration: "2:44", blurb: "No phone, no reservation. She just hasn&rsquo;t gone out yet." },
+    { pos: 3, title: "Foodie",          date: "2026-12-25", youtube: "", cover: "03-foodie.jpg",        duration: "2:44", blurb: "No phone, no reservation. She just hasn&rsquo;t gone out yet." },
     { pos: 4, title: "YIP",             date: "2026-12-13", youtube: "", cover: "04-yip.jpg",           duration: "2:51", blurb: "Everybody brought a puppy. I brought a five-oh-three-b." },
     { pos: 5, title: "It&rsquo;s a Process", date: "2026-12-22", youtube: "", cover: "05-its-a-process.jpg", duration: "3:44", blurb: "Dinner&rsquo;s just a page away." },
     { pos: 6, title: "Ship of Theseus", date: "2026-12-15", youtube: "", cover: "06-ship-of-theseus.jpg", duration: "4:25", blurb: "Two hundred mods in. Is it still the same ship?" },
