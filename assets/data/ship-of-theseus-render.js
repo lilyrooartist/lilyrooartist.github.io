@@ -55,12 +55,13 @@
   document.querySelectorAll('[data-sot-rollout]').forEach(function (box) {
     var groups = {};
     R.tracks.forEach(function (t) { (groups[t.date] = groups[t.date] || []).push(t); });
+    if (!groups[R.albumDate]) groups[R.albumDate] = [];   // album-only day still gets a card
     var dates = Object.keys(groups).sort();
     box.innerHTML = dates.map(function (dt) {
       var ts = groups[dt], out = dt <= today;
       var names = ts.map(function (t) { return out ? '<a href="' + href(t) + '" target="_blank" rel="noopener">' + t.title + '</a>' : t.title; }).join(', ');
       var label = fmt(dt);
-      var note = (dt === R.albumDate) ? ' + full album' : '';
+      var note = (dt === R.albumDate) ? (names ? ' + full album' : 'Full album') : '';
       return '<div class="' + (out ? 'is-out' : '') + '"><div class="when">' + label + (out ? ' &middot; out now' : '') + '</div><div class="what">' + names + note + '</div></div>';
     }).join('');
   });
