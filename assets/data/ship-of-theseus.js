@@ -19,6 +19,6 @@ window.LR_RELEASES = {
     { pos: 6, title: "Ship of Theseus", date: "2026-12-15", youtube: "", cover: "06-ship-of-theseus.jpg", duration: "4:25", blurb: "Two hundred mods in. Is it still the same ship?" },
     { pos: 7, title: "Cursive",         date: "2026-12-20", youtube: "", cover: "07-cursive.jpg",       duration: "3:32", blurb: "A quill, red wax, and a signature that looks extremely nice." },
     { pos: 8, title: "20 Questions",    date: "2026-12-27", youtube: "", cover: "08-20-questions.jpg",  duration: "3:21", blurb: "Twenty questions, Da. You know more than you know." },
-    { pos: 9, title: "Going Bigger",    date: "2026-12-08", youtube: "", cover: "09-going-bigger.jpg",  duration: "3:07", blurb: "Bigger than the case it came in. Bigger than the car." }
+    { pos: 9, title: "Going Bigger",    date: "2026-12-08", youtube: "https://youtu.be/xmjih6xdEP0", cover: "09-going-bigger.jpg",  duration: "3:07", blurb: "Bigger than the case it came in. Bigger than the car." }
   ]
 };
