@@ -32,12 +32,11 @@
   document.querySelectorAll('[data-sot-tracklist]').forEach(function (ol) {
     ol.innerHTML = R.tracks.map(function (t) {
       var out = isOut(t);
-      var tag = '<span class="single' + (out ? ' out' : '') + '">' + statusText(t) + '</span>';
       var title = out ? '<a class="tlink" href="' + href(t) + '" target="_blank" rel="noopener">' + t.title + '</a>' : t.title;
       var watch = out ? ' <a class="watch" href="' + href(t) + '" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>' : '';
       return '<li><span class="n">' + String(t.pos).padStart(2, '0') + '</span>' +
         '<img src="/assets/albums/ship-of-theseus/art/' + t.cover + '" alt="' + t.title.replace(/&rsquo;/g, "'") + ' cover art" width="72" height="72">' +
-        '<span class="t">' + title + tag + '<small>' + t.blurb + watch + '</small></span>' +
+        '<span class="t">' + title + '<small>' + t.blurb + watch + '</small></span>' +
         '<span class="d">' + t.duration + '</span></li>';
     }).join('');
   });
@@ -62,7 +61,7 @@
       var names = ts.map(function (t) { return out ? '<a href="' + href(t) + '" target="_blank" rel="noopener">' + t.title + '</a>' : t.title; }).join(', ');
       var label = fmt(dt);
       var note = (dt === R.albumDate) ? (names ? ' + full album' : 'Full album') : '';
-      return '<div class="' + (out ? 'is-out' : '') + '"><div class="when">' + label + (out ? ' &middot; out now' : '') + '</div><div class="what">' + names + note + '</div></div>';
+      return '<div class="' + (out ? 'is-out' : '') + '"><div class="when">' + label + '</div><div class="what">' + names + note + '</div></div>';
     }).join('');
   });
 })();
